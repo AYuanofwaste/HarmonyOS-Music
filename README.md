@@ -293,6 +293,7 @@ GET /comment/music?id={songId}&limit=1
 
 ## 致谢
 
+- [黑马云音乐](https://gitee.com/itheima361163185/HeimaMusic) — 本项目参考黑马云音乐的鸿蒙音乐应用开发教程
 - [NeteaseCloudMusicApi](https://github.com/Binaryify/NeteaseCloudMusicApi) — 网易云音乐非官方 API，提供丰富的音乐数据接口
 - [HarmonyOS 开发者文档](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/) — 鸿蒙官方开发指南
 - [ArkUI 框架文档](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-overview) — 声明式 UI 开发框架
