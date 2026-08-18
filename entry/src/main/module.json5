@@ -1,0 +1,63 @@
+{
+  "module": {
+    "routerMap": "$profile:route_map",  //声明配置文件
+    "requestPermissions": [   //开通网络权限
+      {
+        "name": "ohos.permission.INTERNET"
+      },
+      {"name": "ohos.permission.KEEP_BACKGROUND_RUNNING"}//后台播放权限
+    ],
+    "name": "entry",
+    "type": "entry",
+    "description": "$string:module_desc",
+    "mainElement": "EntryAbility",
+    "deviceTypes": [
+      "phone",
+      "tablet",
+      "2in1"
+    ],
+    "deliveryWithInstall": true,
+    "installationFree": false,
+    "pages": "$profile:main_pages",
+    "abilities": [
+      {
+        "backgroundModes": [
+          // 长时任务类型的配置项
+          "audioPlayback"  //后台播放
+        ],
+        "name": "EntryAbility",
+        "srcEntry": "./ets/entryability/EntryAbility.ets",
+        "description": "$string:EntryAbility_desc",
+        "icon": "$media:icon",  //软件图标
+        "label": "$string:EntryAbility_label",  //软件名字
+        "startWindowIcon": "$media:icon", //软件启动图标
+        "startWindowBackground": "$color:start_window_background",
+        "exported": true,
+        "skills": [
+          {
+            "entities": [
+              "entity.system.home"
+            ],
+            "actions": [
+              "ohos.want.action.home"
+            ]
+          }
+        ]
+      }
+    ],
+    "extensionAbilities": [
+      {
+        "name": "EntryBackupAbility",
+        "srcEntry": "./ets/entrybackupability/EntryBackupAbility.ets",
+        "type": "backup",
+        "exported": false,
+        "metadata": [
+          {
+            "name": "ohos.extension.backup",
+            "resource": "$profile:backup_config"
+          }
+        ],
+      }
+    ]
+  }
+}
